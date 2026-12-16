@@ -14,6 +14,10 @@ interested in good ux, devops, ai tooling, automations
 
 [More on the blog](https://www.olegkoval.com/blog) · [Substack](https://olko.substack.com)
 
+## Case studies
+
+- [Delusional Gate — The generator got 88.6% faster. Did the deployment?](case-studies/delusional-gate-deployment.md)
+
 ## Elsewhere
 
 [![Portfolio](https://img.shields.io/badge/-olegkoval.com-FF5722?style=flat-square&logo=rss&logoColor=white)](https://www.olegkoval.com)
